@@ -1,0 +1,28 @@
+img{
+    width: 30px;
+    height: 30px;
+}
+h2{
+    color: steelblue;
+    background-color: paleturquoise;
+}
+
+table{
+   border: 1px solid;
+   border-collapse: collapse;
+   width: 75%;
+}
+
+th{
+    border-bottom: 1px solid;
+    background-color: lightskyblue;
+}
+
+tr:hover {
+    background-color: lightblue;
+    color: dodgerblue ;
+}
+
+td:nth-child(n+3):nth-child(-n+11){
+    text-align: center;
+}
